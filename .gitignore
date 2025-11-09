@@ -1,0 +1,7 @@
+logs/
+data/
+venv/
+__pycache__/
+*.pth.tar
+*.npy
+.vscode/
